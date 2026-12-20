@@ -1,23 +1,27 @@
 # Asymptora
 
-Pesquisa independente sobre o setor elétrico brasileiro, lida na fonte primária, com a conta à mostra.
+Pesquisa independente sobre o setor elétrico brasileiro: dados públicos, estatística e modelagem, com a conta à mostra.
 
 Duas frentes, com o mesmo peso:
 
 - **Mercado, preço e risco** (Higor Cazuza): formação do preço de curto prazo, hidrologia e clima como risco de preço, risco de contratos e de contraparte, séries temporais aplicadas ao setor elétrico.
 - **Sistemas elétricos e armazenamento** (Janaína Cazuza): requisitos de conexão à rede, cortes de geração e restrições de rede, armazenamento em baterias (BESS), recursos baseados em inversores.
 
+## Método e ferramentas
+
+- **Dados:** só fontes públicas (ONS, CCEE, ANEEL). Cada série traz fonte, licença, colunas e método de coleta, e o histórico de cada valor fica no git.
+- **Coleta:** coletores em Python, agendados e automatizados, com validação do esquema de cada arquivo, testes e abertura de issue quando a fonte muda ou atrasa.
+- **Análise:** estatística e séries temporais, com o cálculo e o dado à mostra para quem quiser refazer.
+
 ## Onde está o trabalho
 
 - [www.asymptora.com](https://www.asymptora.com): painéis com dados públicos, artigos técnicos, notebooks e perfis dos autores.
+- [dados](https://github.com/asymptora/dados): coletores e séries de dados públicos, com ficha de dados por série.
 - [Substack](https://asymptora.substack.com): ensaios e a newsletter.
-- [dados](https://github.com/asymptora/dados): coletores e séries de dados públicos do ONS, da CCEE e da ANEEL, com fonte, licença e ficha de dados por série.
 
 ## Como trabalhamos
 
-Só dados públicos. Cada série traz fonte, licença e método de coleta, e todo número pode ser rastreado até o arquivo de origem. Análises e modelos saem em repositórios públicos próprios, cada um com a sua licença. Erros são corrigidos em público, no mesmo lugar em que foram publicados.
-
-A Asymptora não analisa valores mobiliários nem recomenda comprar ou vender.
+Análises e modelos saem em repositórios públicos próprios, cada um com a sua licença. Erros são corrigidos em público, no mesmo lugar em que foram publicados. A Asymptora não analisa valores mobiliários nem recomenda comprar ou vender.
 
 ## Contato
 
