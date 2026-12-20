@@ -1,26 +1,24 @@
 # Asymptora
 
-Software engineering with the rigor that production systems demand.
+Pesquisa independente sobre o setor elétrico brasileiro, lida na fonte primária, com a conta à mostra.
 
-We build Java backend systems with a focus on domain modeling, code quality, and architecture that withstands scrutiny, not just demonstration.
+Duas frentes, com o mesmo peso:
 
-## How We Work
+- **Mercado, preço e risco** (Higor Cazuza): formação do preço de curto prazo, hidrologia e clima como risco de preço, risco de contratos e de contraparte, séries temporais aplicadas ao setor elétrico.
+- **Sistemas elétricos e armazenamento** (Janaína Cazuza): requisitos de conexão à rede, cortes de geração e restrições de rede, armazenamento em baterias (BESS), recursos baseados em inversores.
 
-Each product starts with a documented specification, with requirements and progression criteria defined before implementation. Work does not move forward based on a perception of quality. It moves forward when the established criteria are met.
+## Onde está o trabalho
 
-Every significant engineering decision is documented, along with the reasoning behind it, including the alternatives that were rejected. Every mistake is analyzed and turned into documented knowledge.
+- [www.asymptora.com](https://www.asymptora.com): painéis com dados públicos, artigos técnicos, notebooks e perfis dos autores.
+- [Substack](https://asymptora.substack.com): ensaios e a newsletter.
+- [dados](https://github.com/asymptora/dados): coletores e séries de dados públicos do ONS, da CCEE e da ANEEL, com fonte, licença e ficha de dados por série.
 
-We operate our own servers: a provisioned and maintained homelab used to run, test, and maintain in production what we build.
+## Como trabalhamos
 
-Asymptora is built and maintained by [Higor Cazuza](https://github.com/higorcazuza81) and [Janaína Cazuza](https://github.com/janainacazuza), software engineers.
+Só dados públicos. Cada série traz fonte, licença e método de coleta, e todo número pode ser rastreado até o arquivo de origem. Análises e modelos saem em repositórios públicos próprios, cada um com a sua licença. Erros são corrigidos em público, no mesmo lugar em que foram publicados.
 
-## What's Here
+A Asymptora não analisa valores mobiliários nem recomenda comprar ou vender.
 
-* **[infra](https://github.com/asymptora/infra)** — the homelab infrastructure described above, provisioned and documented publicly.
-* **[www](https://github.com/asymptora/www)** — the source for the site below.
-* **[asymptora.com](https://www.asymptora.com)** — currently under active development.
+## Contato
 
----
-
-No one requires this level of rigor from an engineering lab.
-Asymptora does.
+[contact@asymptora.com](mailto:contact@asymptora.com)
