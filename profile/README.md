@@ -1,6 +1,6 @@
 # Asymptora
 
-Pesquisa independente sobre o setor elétrico brasileiro: dados públicos, estatística e modelagem, com a conta à mostra.
+Pesquisa independente sobre o setor elétrico brasileiro: dados públicos, estatística e modelagem, com métodos e cálculos verificáveis.
 
 Duas frentes, com o mesmo peso:
 
@@ -11,7 +11,7 @@ Duas frentes, com o mesmo peso:
 
 - **Dados:** só fontes públicas (ONS, CCEE, ANEEL). Cada série traz fonte, licença, colunas e método de coleta, e o histórico de cada valor fica no git.
 - **Coleta:** coletores em Python, agendados e automatizados, com validação do esquema de cada arquivo, testes e abertura de issue quando a fonte muda ou atrasa.
-- **Análise:** estatística e séries temporais, com o cálculo e o dado à mostra para quem quiser refazer.
+- **Análise:** estatística e séries temporais, com dados e cálculos publicados para permitir a verificação.
 
 ## Onde está o trabalho
 
