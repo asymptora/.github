@@ -1,18 +1,21 @@
 # Asymptora
 
-Pesquisa independente sobre o setor elétrico brasileiro. Usamos só dados públicos, publicamos a conta junto com o
-número e registramos o que muda depois.
+Publicação independente de pesquisa e análise do setor elétrico brasileiro. Usamos só dados públicos, publicamos a
+conta junto com o número e registramos o que muda depois.
 
-**In English.** Independent research on the Brazilian power sector, by Higor Cazuza and Janaína Cazuza. We use public
-data only, publish the calculation along with each number and log what changes afterwards. Documentation is in
-Portuguese, with English summaries.
+**In English.** Independent publication of research and analysis on the Brazilian power sector, by Higor Cazuza and
+Janaína Cazuza. We use public data only, publish the calculation along with each number and log what changes
+afterwards. Documentation is in Portuguese, with English summaries.
 
 ## Por onde começar
 
 | Repositório | O que tem | Para quem quer |
 |---|---|---|
-| [dados](https://github.com/asymptora/dados) | Séries do ONS, da CCEE e da ANEEL, coletadas duas vezes por dia, com origem, qualidade e revisões, e o cálculo dos indicadores | Usar os dados ou ver como a coleta e o cálculo funcionam |
+| [dados](https://github.com/asymptora/dados) | Séries do ONS e da CCEE, coletadas duas vezes por dia, e da ANEEL, uma vez por semana, com origem, qualidade e revisões, e o cálculo dos indicadores | Usar os dados ou ver como a coleta e o cálculo funcionam |
 | [metodos](https://github.com/asymptora/metodos) | Cinco notebooks que refazem os números do site por outro caminho, e o registro do primeiro teste de hipótese | Conferir uma conclusão e ver do que ela depende |
+
+Para citar: dados, [10.5281/zenodo.25853507](https://doi.org/10.5281/zenodo.25853507); métodos,
+[10.5281/zenodo.25853426](https://doi.org/10.5281/zenodo.25853426).
 
 O resultado está no [www.asymptora.com](https://www.asymptora.com), e os ensaios, no
 [Substack](https://asymptora.substack.com).
